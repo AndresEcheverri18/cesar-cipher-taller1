@@ -61,4 +61,4 @@ Cada prueba de cifrado además verifica automáticamente que, al descifrar el re
 
 ## 👤 Autor
 
-Andrés David Echeverri Barrientos — SI3006 Ciberseguridad — Universidad EAFIT
+Andrés David Echeverri Barrientos, Samuel Molina Echeverri, David Felipe Rios, Maria Antonia Muñoz, Isabella Bejarano, Juan Carlos Fernández Vanoy — SI3006 Ciberseguridad — Universidad EAFIT
