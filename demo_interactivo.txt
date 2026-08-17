@@ -1,0 +1,33 @@
+==================================================
+   CIFRADO Y DESCIFRADO CÉSAR
+==================================================
+1. Cifrar texto
+2. Descifrar texto
+3. Salir
+==================================================
+Seleccione una opción (1-3): Ingrese el texto a cifrar: Ingrese la llave numérica: 
+Texto original : Hola Mundo Ciberseguridad
+Llave usada    : 4
+Texto cifrado  : Lspe Qyrhs Gmfivwikyvmheh
+
+==================================================
+   CIFRADO Y DESCIFRADO CÉSAR
+==================================================
+1. Cifrar texto
+2. Descifrar texto
+3. Salir
+==================================================
+Seleccione una opción (1-3): Ingrese el texto a descifrar: Ingrese la llave numérica: 
+Texto cifrado   : Lspe Qyrhs Gmfivwikyvmheh
+Llave usada     : 4
+Texto descifrado: Hola Mundo Ciberseguridad
+
+==================================================
+   CIFRADO Y DESCIFRADO CÉSAR
+==================================================
+1. Cifrar texto
+2. Descifrar texto
+3. Salir
+==================================================
+Seleccione una opción (1-3): 
+¡Hasta luego!

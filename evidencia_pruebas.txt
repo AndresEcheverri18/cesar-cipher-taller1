@@ -1,0 +1,43 @@
+============================================================
+ EVIDENCIA DE PRUEBAS - CIFRADO CÉSAR
+============================================================
+
+--- PRUEBA 1: Cifrado con llave positiva (llave=3) ---
+Texto original : Ataque cibernetico en curso
+Llave          : 3
+Texto cifrado  : Dwdtxh flehuqhwlfr hq fxuvr
+Verificación (descifrando de nuevo): Ataque cibernetico en curso
+Estado: OK, el descifrado del texto cifrado coincide con el original.
+
+--- PRUEBA 2: Cifrado con llave mayor a 26 (llave=29, equivalente a 3) ---
+Texto original : Seguridad EAFIT 2026
+Llave          : 29
+Texto cifrado  : Vhjxulgdg HDILW 2026
+Verificación (descifrando de nuevo): Seguridad EAFIT 2026
+Estado: OK, el descifrado del texto cifrado coincide con el original.
+
+--- PRUEBA 3: Cifrado con llave negativa (llave=-5) ---
+Texto original : DevSecOps Taller Uno
+Llave          : -5
+Texto cifrado  : YzqNzxJkn Ovggzm Pij
+Verificación (descifrando de nuevo): DevSecOps Taller Uno
+Estado: OK, el descifrado del texto cifrado coincide con el original.
+
+--- PRUEBA 4: Cifrado de texto con números y símbolos (llave=7) ---
+Texto original : Contraseña: Segura#2026!
+Llave          : 7
+Texto cifrado  : Jvuayhzlñh: Zlnbyh#2026!
+Verificación (descifrando de nuevo): Contraseña: Segura#2026!
+Estado: OK, el descifrado del texto cifrado coincide con el original.
+
+--- PRUEBA 5: Descifrado directo de un mensaje cifrado (llave=10) ---
+(Mensaje cifrado generado para la prueba: Pvkq oxmyxdbknk myx ohsdy)
+
+--- PRUEBA 5: Descifrado directo (llave=10) ---
+Texto cifrado    : Pvkq oxmyxdbknk myx ohsdy
+Llave            : 10
+Texto descifrado : Flag encontrada con exito
+
+============================================================
+ TODAS LAS PRUEBAS FINALIZARON CORRECTAMENTE
+============================================================
